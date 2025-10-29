@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>3d-hub OTP Resend</title>
+  <style>
+    body {
+      background-color: #f9fafb;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+    .container {
+      max-width: 600px;
+      background-color: #ffffff;
+      margin: 40px auto;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      border: 1px solid #e0e0e0;
+      text-align: center;
+    }
+    h2 {
+      color: #2c3e50;
+      margin-bottom: 15px;
+    }
+    p {
+      font-size: 16px;
+      line-height: 1.5;
+      margin: 10px 0;
+    }
+    .otp-box {
+      margin: 20px auto;
+      padding: 10px 15px;
+      max-width: 180px;
+      border: 2px dashed #007bff;
+      border-radius: 8px;
+      background-color: #f0f8ff;
+      font-size: 24px;
+      font-weight: 700;
+      color: #007bff;
+      letter-spacing: 4px;
+      text-align: center;
+      user-select: all;
+    }
+    .note {
+      margin: 20px 0;
+      font-size: 14px;
+      color: #555;
+    }
+    .footer {
+      margin-top: 30px;
+      font-size: 13px;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>🔄 Your OTP Has Been Resent</h2>
+
+    <p>Hi {{ username }},</p>
+    <p>As requested, here is your new One-Time Password (OTP) for logging in to your <strong>3d-hub</strong> account:</p>
+
+    <div class="otp-box" title="Click and copy this OTP">
+      {{ code }}
+    </div>
+
+    <div class="note">
+      This OTP is valid for <strong>{{ expiry_time }} minutes</strong>.<br>
+      If you did not request this code, you can safely ignore this email.
+    </div>
+
+    <div class="footer">
+      This is an automated message from 3d-hub. Please do not reply.
+    </div>
+  </div>
+</body>
+</html>

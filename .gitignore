@@ -1,0 +1,10 @@
+ECHO is on.
+*.pyc
+__pycache__/
+db.sqlite3
+/staticfiles
+/media
+.env
+.vscode/
+.idea/
+.DS_Store
